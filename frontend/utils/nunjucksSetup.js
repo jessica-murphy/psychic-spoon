@@ -1,6 +1,6 @@
 import nunjucks from 'nunjucks';
 import path from 'path';
-import { getLatestBuildFile } from '../utils/buildHelper.js';
+import { getLatestBuildFile } from './buildHelper.js';
 
 /**
  * Sets up Nunjucks as the template engine for the given Express application.

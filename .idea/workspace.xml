@@ -4,9 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="40647df3-40fc-46a9-b61d-69b99bd19077" name="Changes" comment="chore: bump dependencies to latest version">
-      <change beforePath="$PROJECT_DIR$/frontend/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/package-lock.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/package.json" afterDir="false" />
+    <list default="true" id="40647df3-40fc-46a9-b61d-69b99bd19077" name="Changes" comment="chore: update .idea">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/middleware/setupDB.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/middleware/setupDB.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/utils/nunjucksSetup.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/utils/nunjucksSetup.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -23,6 +24,9 @@
   </component>
   <component name="GitRewordedCommitMessages">
     <option name="onto" value="62c4e10100fcdd01d0b17f2d7d204ecb672577e2" />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="QODANA_PROBLEMS_VIEW_TAB" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1
@@ -52,12 +56,21 @@
     "nodejs_package_manager_path": "npm",
     "npm.build.executor": "Run",
     "npm.install.executor": "Run",
+    "settings.editor.selected.configurable": "settings.qodana",
     "to.speed.mode.migration.done": "true",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
+  <component name="QodanaReportsService">
+    <option name="descriptions">
+      <ReportDescription localRun="true" path="/private/var/folders/v1/ww_8y8lx3kv4p8stflhv9m6h0000gn/T/qodana_output1/qodana.sarif.json" reportGuid="f8ab3499-6f54-49a1-bd9e-c00fc3a18473" reportId="stack/qodana/2026-01-30" />
+      <ReportDescription localRun="true" path="/private/var/folders/v1/ww_8y8lx3kv4p8stflhv9m6h0000gn/T/qodana_output/qodana.sarif.json" reportGuid="d3426fd0-4583-47fb-874a-889c1092ccce" reportId="stack/qodana/2026-01-30" />
+      <ReportDescription localRun="true" path="/private/var/folders/v1/ww_8y8lx3kv4p8stflhv9m6h0000gn/T/qodana_output2/qodana.sarif.json" reportGuid="46a48d05-0580-4e15-83ba-80476d379807" reportId="stack/qodana/2026-01-30" />
+    </option>
+  </component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/.idea" />
       <recent name="$PROJECT_DIR$/frontend" />
       <recent name="$PROJECT_DIR$" />
     </key>
@@ -83,7 +96,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1769797719375</updated>
-      <workItem from="1769797720497" duration="3582000" />
+      <workItem from="1769797720497" duration="4210000" />
     </task>
     <task id="LOCAL-00001" summary="chore: add .gitignore">
       <option name="closed" value="true" />
@@ -165,7 +178,23 @@
       <option name="project" value="LOCAL" />
       <updated>1769813927148</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="chore: bump dependencies to latest version">
+      <option name="closed" value="true" />
+      <created>1769814119017</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1769814119017</updated>
+    </task>
+    <task id="LOCAL-00012" summary="chore: update .idea">
+      <option name="closed" value="true" />
+      <created>1769814127403</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1769814127403</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -187,8 +216,8 @@
     <MESSAGE value="chore: add IntelliJ IDE settings" />
     <MESSAGE value="chore: update .gitignore" />
     <MESSAGE value="build: import GOV.UK Frontend Express.js skeleton service" />
-    <MESSAGE value="chore: update .idea" />
     <MESSAGE value="chore: bump dependencies to latest version" />
-    <option name="LAST_COMMIT_MESSAGE" value="chore: bump dependencies to latest version" />
+    <MESSAGE value="chore: update .idea" />
+    <option name="LAST_COMMIT_MESSAGE" value="chore: update .idea" />
   </component>
 </project>
