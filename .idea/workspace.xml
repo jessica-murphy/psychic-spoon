@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="40647df3-40fc-46a9-b61d-69b99bd19077" name="Changes" comment="chore: lint">
-      <change beforePath="$PROJECT_DIR$/frontend/src/scss/main.scss" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/scss/main.scss" afterDir="false" />
-    </list>
+    <list default="true" id="40647df3-40fc-46a9-b61d-69b99bd19077" name="Changes" comment="chore: @import is now deprecated as of Dart Sass 1.80.0" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -67,6 +65,15 @@
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
 }</component>
+  <component name="QodanaHighlightedReportService">
+    <option name="localRunNotPublishedPersistedInfo">
+      <LocalReportPersistedInfo>
+        <option name="path" value="/private/var/folders/v1/ww_8y8lx3kv4p8stflhv9m6h0000gn/T/qodana_output8/qodana.sarif.json" />
+        <option name="reportGuid" value="3b94f16a-253d-4158-a8b7-4c1d3d5d9370" />
+        <option name="reportName" value="stack/qodana/2026-01-30" />
+      </LocalReportPersistedInfo>
+    </option>
+  </component>
   <component name="QodanaIsSelectedPersistenceService">
     <option name="selectedOrLoading" value="true" />
   </component>
@@ -74,6 +81,7 @@
     <option name="descriptions">
       <ReportDescription localRun="true" path="/private/var/folders/v1/ww_8y8lx3kv4p8stflhv9m6h0000gn/T/qodana_output1/qodana.sarif.json" reportGuid="f8ab3499-6f54-49a1-bd9e-c00fc3a18473" reportId="stack/qodana/2026-01-30" />
       <ReportDescription localRun="true" path="/private/var/folders/v1/ww_8y8lx3kv4p8stflhv9m6h0000gn/T/qodana_output/qodana.sarif.json" reportGuid="d3426fd0-4583-47fb-874a-889c1092ccce" reportId="stack/qodana/2026-01-30" />
+      <ReportDescription localRun="true" path="/private/var/folders/v1/ww_8y8lx3kv4p8stflhv9m6h0000gn/T/qodana_output8/qodana.sarif.json" reportGuid="3b94f16a-253d-4158-a8b7-4c1d3d5d9370" reportId="stack/qodana/2026-01-30" />
       <ReportDescription localRun="true" path="/private/var/folders/v1/ww_8y8lx3kv4p8stflhv9m6h0000gn/T/qodana_output2/qodana.sarif.json" reportGuid="46a48d05-0580-4e15-83ba-80476d379807" reportId="stack/qodana/2026-01-30" />
     </option>
   </component>
@@ -105,7 +113,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1769797719375</updated>
-      <workItem from="1769797720497" duration="4567000" />
+      <workItem from="1769797720497" duration="4971000" />
     </task>
     <task id="LOCAL-00001" summary="chore: add .gitignore">
       <option name="closed" value="true" />
@@ -227,7 +235,23 @@
       <option name="project" value="LOCAL" />
       <updated>1769814859740</updated>
     </task>
-    <option name="localTasksCounter" value="16" />
+    <task id="LOCAL-00016" summary="chore: lint">
+      <option name="closed" value="true" />
+      <created>1769815047532</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1769815047532</updated>
+    </task>
+    <task id="LOCAL-00017" summary="chore: @import is now deprecated as of Dart Sass 1.80.0">
+      <option name="closed" value="true" />
+      <created>1769815296963</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1769815296963</updated>
+    </task>
+    <option name="localTasksCounter" value="18" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -252,6 +276,7 @@
     <MESSAGE value="chore: bump dependencies to latest version" />
     <MESSAGE value="chore: update .idea" />
     <MESSAGE value="chore: lint" />
-    <option name="LAST_COMMIT_MESSAGE" value="chore: lint" />
+    <MESSAGE value="chore: @import is now deprecated as of Dart Sass 1.80.0" />
+    <option name="LAST_COMMIT_MESSAGE" value="chore: @import is now deprecated as of Dart Sass 1.80.0" />
   </component>
 </project>
