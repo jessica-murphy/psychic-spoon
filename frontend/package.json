@@ -39,7 +39,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.39.2",
-    "chokidar": "3.6.0",
+    "chokidar": "^5.0.0",
     "connect-livereload": "^0.6.1",
     "esbuild": "^0.27.2",
     "esbuild-plugin-copy": "^2.1.1",
@@ -55,5 +55,8 @@
     "prettier": "^3.8.1",
     "rimraf": "^6.1.2",
     "sass": "^1.97.3"
+  },
+  "overrides": {
+    "chokidar": "$chokidar"
   }
 }
