@@ -4,9 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="40647df3-40fc-46a9-b61d-69b99bd19077" name="Changes" comment="chore: @import is now deprecated as of Dart Sass 1.80.0">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/esbuild.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/esbuild.js" afterDir="false" />
+    <list default="true" id="40647df3-40fc-46a9-b61d-69b99bd19077" name="Changes" comment="chore: add TODO not to header">
+      <change beforePath="$PROJECT_DIR$/frontend/.env" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/.env" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -116,7 +115,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1769797719375</updated>
-      <workItem from="1769797720497" duration="5771000" />
+      <workItem from="1769797720497" duration="7364000" />
     </task>
     <task id="LOCAL-00001" summary="chore: add .gitignore">
       <option name="closed" value="true" />
@@ -262,7 +261,47 @@
       <option name="project" value="LOCAL" />
       <updated>1769815598001</updated>
     </task>
-    <option name="localTasksCounter" value="19" />
+    <task id="LOCAL-00019" summary="chore: silence govuk-frontend deprecations&#10;&#10;See https://github.com/alphagov/govuk-frontend/issues/6664">
+      <option name="closed" value="true" />
+      <created>1769816528754</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1769816528754</updated>
+    </task>
+    <task id="LOCAL-00020" summary="fix: define service phase">
+      <option name="closed" value="true" />
+      <created>1769817078109</created>
+      <option name="number" value="00020" />
+      <option name="presentableId" value="LOCAL-00020" />
+      <option name="project" value="LOCAL" />
+      <updated>1769817078109</updated>
+    </task>
+    <task id="LOCAL-00021" summary="build: define service phase">
+      <option name="closed" value="true" />
+      <created>1769817488026</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1769817488026</updated>
+    </task>
+    <task id="LOCAL-00022" summary="build: define environment variables">
+      <option name="closed" value="true" />
+      <created>1769817628184</created>
+      <option name="number" value="00022" />
+      <option name="presentableId" value="LOCAL-00022" />
+      <option name="project" value="LOCAL" />
+      <updated>1769817628184</updated>
+    </task>
+    <task id="LOCAL-00023" summary="chore: add TODO not to header">
+      <option name="closed" value="true" />
+      <created>1769817713162</created>
+      <option name="number" value="00023" />
+      <option name="presentableId" value="LOCAL-00023" />
+      <option name="project" value="LOCAL" />
+      <updated>1769817713162</updated>
+    </task>
+    <option name="localTasksCounter" value="24" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -288,6 +327,13 @@
     <MESSAGE value="chore: update .idea" />
     <MESSAGE value="chore: lint" />
     <MESSAGE value="chore: @import is now deprecated as of Dart Sass 1.80.0" />
-    <option name="LAST_COMMIT_MESSAGE" value="chore: @import is now deprecated as of Dart Sass 1.80.0" />
+    <MESSAGE value="chore: silence govuk-frontend deprecations&#10;&#10;See https://github.com/alphagov/govuk-frontend/issues/6664" />
+    <MESSAGE value="fix: define environment variables" />
+    <MESSAGE value="fix: define service phase" />
+    <MESSAGE value="build: define service phase" />
+    <MESSAGE value="build: define environment variables" />
+    <MESSAGE value="build: define environment variables" />
+    <MESSAGE value="chore: add TODO not to header" />
+    <option name="LAST_COMMIT_MESSAGE" value="chore: add TODO not to header" />
   </component>
 </project>
