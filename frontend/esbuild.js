@@ -68,7 +68,13 @@ const buildScss = async () => {
     outfile: `public/css/main.${buildNumber}.css`,
     plugins: [
       sassPlugin({
-        resolveDir: path.resolve('src/scss'),
+        silenceDeprecations: [                  // Silence common govuk-frontend warnings
+          'if-function',
+          'slash-div',
+          'color-functions',
+          'import',
+          'global-builtin'
+        ],
         /**
          * Transforms SCSS content to update asset paths.
          * @param {string} source - Original SCSS source content.
