@@ -1,6 +1,7 @@
-import {setupMiddlewares} from './commonMiddleware.js';
+import { setupMiddlewares } from './commonMiddleware.js';
 import { setupCsrf } from './setupCsrf.js';
 import { setupConfig } from './setupConfigs.js';
 import { setupDB } from './setupDB.js';
+import { setupImageProxy } from './setupImageProxy.js';
 
-export { setupMiddlewares, setupCsrf, setupConfig, setupDB };
+export { setupMiddlewares, setupCsrf, setupConfig, setupDB, setupImageProxy };

@@ -2,7 +2,7 @@ import express from 'express';
 import chalk from 'chalk';
 import morgan from 'morgan';
 import compression from 'compression';
-import { setupCsrf, setupMiddlewares, setupConfig, setupDB } from '../middleware';
+import { setupCsrf, setupMiddlewares, setupConfig, setupDB, setupImageProxy } from '../middleware';
 import session from 'express-session';
 import { nunjucksSetup, rateLimitSetUp, helmetSetup, axiosMiddleware, displayAsciiBanner} from '../utils';
 import config from '../config';
@@ -135,3 +135,5 @@ setupDB(app).then(() => {
 }).catch(error => {
   console.error('Failed to set up the database:', error);
 });
+
+setupImageProxy(app);
