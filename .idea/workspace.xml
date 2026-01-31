@@ -4,8 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="40647df3-40fc-46a9-b61d-69b99bd19077" name="Changes" comment="feat: add whitelist to image proxy">
-      <change beforePath="$PROJECT_DIR$/frontend/.env" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/.env" afterDir="false" />
+    <list default="true" id="40647df3-40fc-46a9-b61d-69b99bd19077" name="Changes" comment="content: add recipe source">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/views/partials/recipe_overview.njk" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/views/partials/recipe_overview.njk" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -22,10 +23,10 @@
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="GitRewordedCommitMessages">
-    <option name="onto" value="df127fc16ec9581abe74d6543295ba8b79e2dbc0" />
+    <option name="onto" value="62f299c05c975227fdb13411111dd5a414952358" />
   </component>
   <component name="ProblemsViewState">
-    <option name="selectedTabId" value="CurrentFile" />
+    <option name="selectedTabId" value="ProjectErrors" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1
@@ -38,7 +39,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Node.js.start-server.js.executor": "Run",
+    "Node.js.start-server.js.executor": "Debug",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -101,7 +102,7 @@
       <workItem from="1769797720497" duration="8093000" />
       <workItem from="1769818573464" duration="2227000" />
       <workItem from="1769820813123" duration="874000" />
-      <workItem from="1769821697002" duration="20187000" />
+      <workItem from="1769821697002" duration="21572000" />
     </task>
     <task id="LOCAL-00001" summary="chore: add .gitignore">
       <option name="closed" value="true" />
@@ -415,7 +416,31 @@
       <option name="project" value="LOCAL" />
       <updated>1769899146335</updated>
     </task>
-    <option name="localTasksCounter" value="40" />
+    <task id="LOCAL-00040" summary="feat: add whitelist to image proxy">
+      <option name="closed" value="true" />
+      <created>1769899223874</created>
+      <option name="number" value="00040" />
+      <option name="presentableId" value="LOCAL-00040" />
+      <option name="project" value="LOCAL" />
+      <updated>1769899223874</updated>
+    </task>
+    <task id="LOCAL-00041" summary="feat: add whitelist to image proxy">
+      <option name="closed" value="true" />
+      <created>1769899403389</created>
+      <option name="number" value="00041" />
+      <option name="presentableId" value="LOCAL-00041" />
+      <option name="project" value="LOCAL" />
+      <updated>1769899403389</updated>
+    </task>
+    <task id="LOCAL-00042" summary="content: add recipe source">
+      <option name="closed" value="true" />
+      <created>1769901450423</created>
+      <option name="number" value="00042" />
+      <option name="presentableId" value="LOCAL-00042" />
+      <option name="project" value="LOCAL" />
+      <updated>1769901450423</updated>
+    </task>
+    <option name="localTasksCounter" value="43" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -460,6 +485,7 @@
     <MESSAGE value="feat: add whitelist to  image proxy" />
     <MESSAGE value="feat: add image proxy" />
     <MESSAGE value="feat: add whitelist to image proxy" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: add whitelist to image proxy" />
+    <MESSAGE value="content: add recipe source" />
+    <option name="LAST_COMMIT_MESSAGE" value="content: add recipe source" />
   </component>
 </project>
