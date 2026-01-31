@@ -4,9 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="40647df3-40fc-46a9-b61d-69b99bd19077" name="Changes" comment="refactor: split index.njk into Nunjucks partials">
+    <list default="true" id="40647df3-40fc-46a9-b61d-69b99bd19077" name="Changes" comment="content: attempt to insert image">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/views/main/index.njk" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/views/main/index.njk" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/views/partials/recipe_overview.njk" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/views/partials/recipe_overview.njk" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -23,14 +23,7 @@
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="GitRewordedCommitMessages">
-    <option name="commitMessagesMapping">
-      <RewordedCommitMessageMapping>
-        <option name="originalMessage" value="build: define environment variables" />
-        <option name="rewordedMessage" value="build: define environment variables" />
-      </RewordedCommitMessageMapping>
-    </option>
-    <option name="currentCommit" value="1" />
-    <option name="onto" value="81edbf2fab48c7c551672653705ac5c40109cf0b" />
+    <option name="onto" value="df127fc16ec9581abe74d6543295ba8b79e2dbc0" />
   </component>
   <component name="ProblemsViewState">
     <option name="selectedTabId" value="CurrentFile" />
@@ -55,7 +48,7 @@
     &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
     &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/Users/jessmurphy/Desktop/recipes/stack&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/jessmurphy/Desktop/recipes/stack/frontend/src/assets/images&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
@@ -77,7 +70,15 @@
     </option>
   </component>
   <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/frontend/src/assets/images" />
+      <recent name="$PROJECT_DIR$/frontend/public/assets/images" />
+      <recent name="$PROJECT_DIR$/frontend/images" />
+      <recent name="$PROJECT_DIR$/frontend/assets/images" />
+    </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/frontend/public/assets/images" />
+      <recent name="$PROJECT_DIR$/frontend/dist/assets/images" />
       <recent name="$PROJECT_DIR$/.idea" />
       <recent name="$PROJECT_DIR$/frontend" />
       <recent name="$PROJECT_DIR$" />
@@ -100,7 +101,7 @@
       <workItem from="1769797720497" duration="8093000" />
       <workItem from="1769818573464" duration="2227000" />
       <workItem from="1769820813123" duration="874000" />
-      <workItem from="1769821697002" duration="686000" />
+      <workItem from="1769821697002" duration="11819000" />
     </task>
     <task id="LOCAL-00001" summary="chore: add .gitignore">
       <option name="closed" value="true" />
@@ -318,7 +319,47 @@
       <option name="project" value="LOCAL" />
       <updated>1769821730384</updated>
     </task>
-    <option name="localTasksCounter" value="28" />
+    <task id="LOCAL-00028" summary="refactor: split index.njk into width containers&#10;&#10;See https://design-system.service.gov.uk/styles/layout/#common-layouts">
+      <option name="closed" value="true" />
+      <created>1769822572562</created>
+      <option name="number" value="00028" />
+      <option name="presentableId" value="LOCAL-00028" />
+      <option name="project" value="LOCAL" />
+      <updated>1769822572562</updated>
+    </task>
+    <task id="LOCAL-00029" summary="content: attempt to insert image">
+      <option name="closed" value="true" />
+      <created>1769823837170</created>
+      <option name="number" value="00029" />
+      <option name="presentableId" value="LOCAL-00029" />
+      <option name="project" value="LOCAL" />
+      <updated>1769823837170</updated>
+    </task>
+    <task id="LOCAL-00030" summary="content: attempt to insert image">
+      <option name="closed" value="true" />
+      <created>1769824647218</created>
+      <option name="number" value="00030" />
+      <option name="presentableId" value="LOCAL-00030" />
+      <option name="project" value="LOCAL" />
+      <updated>1769824647218</updated>
+    </task>
+    <task id="LOCAL-00031" summary="content: attempt to insert image">
+      <option name="closed" value="true" />
+      <created>1769824660940</created>
+      <option name="number" value="00031" />
+      <option name="presentableId" value="LOCAL-00031" />
+      <option name="project" value="LOCAL" />
+      <updated>1769824660940</updated>
+    </task>
+    <task id="LOCAL-00032" summary="content: attempt to insert image">
+      <option name="closed" value="true" />
+      <created>1769883528260</created>
+      <option name="number" value="00032" />
+      <option name="presentableId" value="LOCAL-00032" />
+      <option name="project" value="LOCAL" />
+      <updated>1769883528260</updated>
+    </task>
+    <option name="localTasksCounter" value="33" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -356,6 +397,8 @@
     <MESSAGE value="build: define environment variables" />
     <MESSAGE value="content: add initial recipe content" />
     <MESSAGE value="refactor: split index.njk into Nunjucks partials" />
-    <option name="LAST_COMMIT_MESSAGE" value="refactor: split index.njk into Nunjucks partials" />
+    <MESSAGE value="refactor: split index.njk into width containers&#10;&#10;See https://design-system.service.gov.uk/styles/layout/#common-layouts" />
+    <MESSAGE value="content: attempt to insert image" />
+    <option name="LAST_COMMIT_MESSAGE" value="content: attempt to insert image" />
   </component>
 </project>
