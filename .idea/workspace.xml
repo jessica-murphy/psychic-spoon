@@ -4,8 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="40647df3-40fc-46a9-b61d-69b99bd19077" name="Changes" comment="content: insert image and apply styling&#10;&#10;# Conflicts:&#10;#&#9;.idea/workspace.xml&#10;#&#9;frontend/views/partials/recipe_overview.njk">
-      <change beforePath="$PROJECT_DIR$/frontend/views/partials/recipe_overview.njk" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/views/partials/recipe_overview.njk" afterDir="false" />
+    <list default="true" id="40647df3-40fc-46a9-b61d-69b99bd19077" name="Changes" comment="content: add json data for first recipe">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/json/aeb9d58b-7eb0-4110-acc2-960d7c593e8e.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/data/aeb9d58b-7eb0-4110-acc2-960d7c593e8e.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/views/main/index.njk" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/views/main/index.njk" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -22,6 +24,13 @@
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="GitRewordedCommitMessages">
+    <option name="commitMessagesMapping">
+      <RewordedCommitMessageMapping>
+        <option name="originalMessage" value="refactor: split index.njk into Nunjucks partials" />
+        <option name="rewordedMessage" value="refactor: split index.njk into Nunjucks partials" />
+      </RewordedCommitMessageMapping>
+    </option>
+    <option name="currentCommit" value="1" />
     <option name="onto" value="62f299c05c975227fdb13411111dd5a414952358" />
   </component>
   <component name="ProblemsViewState">
@@ -35,32 +44,32 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Node.js.start-server.js.executor": "Debug",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
-    "javascript.preferred.runtime.type.id": "node",
-    "junie.onboarding.icon.badge.shown": "true",
-    "last_opened_file_path": "/Users/jessmurphy/Desktop/recipes/stack/frontend/views/partials",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "npm.build.executor": "Run",
-    "npm.install.executor": "Run",
-    "settings.editor.selected.configurable": "preferences.pluginManager",
-    "to.speed.mode.migration.done": "true",
-    "ts.external.directory.path": "/Applications/WebStorm.app/Contents/plugins/javascript-plugin/jsLanguageServicesImpl/external",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Node.js.start-server.js.executor&quot;: &quot;Debug&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/jessmurphy/Desktop/recipes/stack/frontend/views/partials&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;npm.build.executor&quot;: &quot;Run&quot;,
+    &quot;npm.install.executor&quot;: &quot;Run&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;/Applications/WebStorm.app/Contents/plugins/javascript-plugin/jsLanguageServicesImpl/external&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="QodanaReportsService">
     <option name="descriptions">
       <ReportDescription localRun="true" path="/private/var/folders/v1/ww_8y8lx3kv4p8stflhv9m6h0000gn/T/qodana_output1/qodana.sarif.json" reportGuid="f8ab3499-6f54-49a1-bd9e-c00fc3a18473" reportId="stack/qodana/2026-01-30" />
@@ -78,11 +87,11 @@
       <recent name="$PROJECT_DIR$/frontend/assets/images" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/frontend/data" />
+      <recent name="$PROJECT_DIR$/.idea" />
+      <recent name="$PROJECT_DIR$/frontend/assets" />
       <recent name="$PROJECT_DIR$/frontend/public/assets/images" />
       <recent name="$PROJECT_DIR$/frontend/dist/assets/images" />
-      <recent name="$PROJECT_DIR$/.idea" />
-      <recent name="$PROJECT_DIR$/frontend" />
-      <recent name="$PROJECT_DIR$" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -440,7 +449,39 @@
       <option name="project" value="LOCAL" />
       <updated>1769901450423</updated>
     </task>
-    <option name="localTasksCounter" value="43" />
+    <task id="LOCAL-00043" summary="refactor: split hero image into Nunjucks partial">
+      <option name="closed" value="true" />
+      <created>1769902198235</created>
+      <option name="number" value="00043" />
+      <option name="presentableId" value="LOCAL-00043" />
+      <option name="project" value="LOCAL" />
+      <updated>1769902198235</updated>
+    </task>
+    <task id="LOCAL-00044" summary="fix">
+      <option name="closed" value="true" />
+      <created>1769902923457</created>
+      <option name="number" value="00044" />
+      <option name="presentableId" value="LOCAL-00044" />
+      <option name="project" value="LOCAL" />
+      <updated>1769902923457</updated>
+    </task>
+    <task id="LOCAL-00045" summary="content: add json data for first recipe">
+      <option name="closed" value="true" />
+      <created>1769903310376</created>
+      <option name="number" value="00045" />
+      <option name="presentableId" value="LOCAL-00045" />
+      <option name="project" value="LOCAL" />
+      <updated>1769903310376</updated>
+    </task>
+    <task id="LOCAL-00046" summary="content: add json data for first recipe">
+      <option name="closed" value="true" />
+      <created>1769903319179</created>
+      <option name="number" value="00046" />
+      <option name="presentableId" value="LOCAL-00046" />
+      <option name="project" value="LOCAL" />
+      <updated>1769903319179</updated>
+    </task>
+    <option name="localTasksCounter" value="47" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -461,9 +502,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="chore: add .gitignore" />
-    <MESSAGE value="chore: add IntelliJ IDE settings" />
-    <MESSAGE value="chore: update .gitignore" />
     <MESSAGE value="build: import GOV.UK Frontend Express.js skeleton service" />
     <MESSAGE value="chore: bump dependencies to latest version" />
     <MESSAGE value="chore: update .idea" />
@@ -477,7 +515,6 @@
     <MESSAGE value="chore: add TODO not to header" />
     <MESSAGE value="build: define environment variables" />
     <MESSAGE value="content: add initial recipe content" />
-    <MESSAGE value="refactor: split index.njk into Nunjucks partials" />
     <MESSAGE value="refactor: split index.njk into width containers&#10;&#10;See https://design-system.service.gov.uk/styles/layout/#common-layouts" />
     <MESSAGE value="content: insert image" />
     <MESSAGE value="content: attempt to insert image" />
@@ -486,6 +523,10 @@
     <MESSAGE value="feat: add image proxy" />
     <MESSAGE value="feat: add whitelist to image proxy" />
     <MESSAGE value="content: add recipe source" />
-    <option name="LAST_COMMIT_MESSAGE" value="content: add recipe source" />
+    <MESSAGE value="refactor: split hero image into Nunjucks partial" />
+    <MESSAGE value="fix" />
+    <MESSAGE value="refactor: split index.njk into Nunjucks partials" />
+    <MESSAGE value="content: add json data for first recipe" />
+    <option name="LAST_COMMIT_MESSAGE" value="content: add json data for first recipe" />
   </component>
 </project>

@@ -1,0 +1,38 @@
+{
+  "id": "aeb9d58b-7eb0-4110-acc2-960d7c593e8e",
+  "title": "Garlic and rosemary chicken with summer ratatouille.",
+  "image": {
+    "url": "https://ichef.bbci.co.uk/food/ic/food_16x9_1600/recipes/garlic_rosemary_chicken_51154_16x9.jpg",
+    "alt": "Garlic and rosemary chicken with summer ratatouille."
+  },
+  "ingredients": [
+    "4 <b><u>garlic</b></u> cloves",
+    "4 small <b><u>chicken breast</b></u> fillets (about 150g/5½oz each)",
+    "2 tbsp <b><u>olive oil</b></u>",
+    "3 <b><u>rosemary</b></u> sprigs, leaves finely chopped",
+    "1 <b><u>lemon</b></u>, zest only",
+    "25g/1oz <b><u>butter</b></u>",
+    "500g/1lb 2oz <b><u>cherry tomatoes</b></u>, halved",
+    "1 large <b><u>courgette</b></u>, chopped",
+    "1 <b><u>red pepper</b></u>, thinly sliced",
+    "1 tbsp <b><u>balsamic vinegar</b></u>",
+    "500g/1lb 2oz fresh <b><u>gnocchi</b></u>",
+    "handful fresh <b><u>basil</b></u> leaves, plus extra to serve",
+    "grated <b><u>pecorino</b></u>, to serve",
+    "sea salt and freshly ground <b><u>black pepper</b></u>"
+  ],
+  "statistics": {
+    "prepTime": "Less than 30 minutes",
+    "cookTime": "10 to 30 mins",
+    "yield": 4,
+    "tags": [
+      "Healthy",
+      "Nut-free",
+      "Pregnancy-friendly"
+    ],
+    "source": {
+      "url": "https://www.bbc.co.uk/food/recipes/garlic_rosemary_chicken_51154",
+      "text": "BBC Food"
+    }
+  }
+}
