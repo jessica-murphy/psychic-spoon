@@ -7,6 +7,7 @@ import session from 'express-session';
 import { nunjucksSetup, rateLimitSetUp, helmetSetup, axiosMiddleware, displayAsciiBanner} from '../utils';
 import config from '../config';
 import indexRouter from '../routes/index';
+import recipeRouter from '../routes/recipe';
 import livereload from 'connect-livereload';
 
 const app = express();
@@ -107,6 +108,12 @@ setupDB(app).then(() => {
    * Serves routes defined in the 'indexRouter' module.
    */
   app.use('/', indexRouter);
+
+  /**
+   * Registers the recipe routes for the application.
+   * Serves routes defined in the 'recipeRouter' module.
+   */
+  app.use('/recipe/', recipeRouter);
 
   /**
    * Enables live-reload middleware in development mode to automatically reload

@@ -1,0 +1,10 @@
+{% extends "base.njk" %}
+
+{% block content %}
+    <h1 class="govuk-heading-xl">{{ config.SERVICE_NAME }}</h1>
+    <h2 class="govuk-heading-l">{{ title }}</h2>
+
+    {% include "partials/recipe_overview.njk" %}
+
+    {% include "partials/recipe_detail.njk" %}
+{% endblock %}
