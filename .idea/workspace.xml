@@ -6,7 +6,8 @@
   <component name="ChangeListManager">
     <list default="true" id="40647df3-40fc-46a9-b61d-69b99bd19077" name="Changes" comment="refactor: split tags into Nunjucks partial and rename quick-reference partial">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/app.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/app.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/utils/buildHelper.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/utils/buildHelper.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/views/base.njk" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/views/base.njk" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -43,32 +44,32 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Node.js.start-server.js.executor": "Debug",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
-    "javascript.preferred.runtime.type.id": "node",
-    "junie.onboarding.icon.badge.shown": "true",
-    "last_opened_file_path": "/Users/jessmurphy/Desktop/recipes/stack/frontend/views/main",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "npm.build.executor": "Run",
-    "npm.install.executor": "Run",
-    "settings.editor.selected.configurable": "preferences.pluginManager",
-    "to.speed.mode.migration.done": "true",
-    "ts.external.directory.path": "/Applications/WebStorm.app/Contents/plugins/javascript-plugin/jsLanguageServicesImpl/external",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Node.js.start-server.js.executor&quot;: &quot;Debug&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/jessmurphy/Desktop/recipes/stack/frontend/views/main&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;npm.build.executor&quot;: &quot;Run&quot;,
+    &quot;npm.install.executor&quot;: &quot;Run&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;/Applications/WebStorm.app/Contents/plugins/javascript-plugin/jsLanguageServicesImpl/external&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="QodanaReportsService">
     <option name="descriptions">
       <ReportDescription localRun="true" path="/private/var/folders/v1/ww_8y8lx3kv4p8stflhv9m6h0000gn/T/qodana_output1/qodana.sarif.json" reportGuid="f8ab3499-6f54-49a1-bd9e-c00fc3a18473" reportId="stack/qodana/2026-01-30" />
@@ -111,15 +112,7 @@
       <workItem from="1769818573464" duration="2227000" />
       <workItem from="1769820813123" duration="874000" />
       <workItem from="1769821697002" duration="21572000" />
-      <workItem from="1769909586522" duration="3850000" />
-    </task>
-    <task id="LOCAL-00005" summary="chore: update .gitignore">
-      <option name="closed" value="true" />
-      <created>1769812682997</created>
-      <option name="number" value="00005" />
-      <option name="presentableId" value="LOCAL-00005" />
-      <option name="project" value="LOCAL" />
-      <updated>1769812682997</updated>
+      <workItem from="1769909586522" duration="6781000" />
     </task>
     <task id="LOCAL-00006" summary="chore: update .idea">
       <option name="closed" value="true" />
@@ -505,7 +498,15 @@
       <option name="project" value="LOCAL" />
       <updated>1769909881982</updated>
     </task>
-    <option name="localTasksCounter" value="54" />
+    <task id="LOCAL-00054" summary="feat: move recipe to /recipe/:id route">
+      <option name="closed" value="true" />
+      <created>1769913698189</created>
+      <option name="number" value="00054" />
+      <option name="presentableId" value="LOCAL-00054" />
+      <option name="project" value="LOCAL" />
+      <updated>1769913698190</updated>
+    </task>
+    <option name="localTasksCounter" value="55" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -526,7 +527,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="chore: lint" />
     <MESSAGE value="chore: @import is now deprecated as of Dart Sass 1.80.0" />
     <MESSAGE value="chore: silence govuk-frontend deprecations&#10;&#10;See https://github.com/alphagov/govuk-frontend/issues/6664" />
     <MESSAGE value="fix: define environment variables" />
@@ -551,6 +551,7 @@
     <MESSAGE value="feat: insert JSON data into template" />
     <MESSAGE value="feat: inject JSON data into template" />
     <MESSAGE value="refactor: split tags into Nunjucks partial and rename quick-reference partial" />
-    <option name="LAST_COMMIT_MESSAGE" value="refactor: split tags into Nunjucks partial and rename quick-reference partial" />
+    <MESSAGE value="feat: move recipe to /recipe/:id route" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: move recipe to /recipe/:id route" />
   </component>
 </project>
