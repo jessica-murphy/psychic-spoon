@@ -1,0 +1,12 @@
+{%- from "govuk/components/tag/macro.njk" import govukTag -%}
+
+<h3 class="govuk-heading-m">Dietary</h3>
+    {% for tag in tags %}
+        {{govukTag({
+            text: tag,
+            classes: "govuk-tag--grey"
+        })}}
+    {% else %}
+        <p class="govuk-body">None</p>
+    {% endfor %}
+<div class="govuk-!-padding-bottom-4"></div>
