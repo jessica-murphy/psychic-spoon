@@ -1,0 +1,9 @@
+<ul class="govuk-list">
+    {% for id, title in contents %}
+        <li>
+            <a class="govuk-link" href={{ "recipe/" + id }}>{{ title }}</a>
+        </li>
+    {% else %}
+        Ready when you are. Add your first recipe at your own pace.
+    {% endfor %}
+</ul>

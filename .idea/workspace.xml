@@ -4,10 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="40647df3-40fc-46a9-b61d-69b99bd19077" name="Changes" comment="refactor: split tags into Nunjucks partial and rename quick-reference partial">
+    <list default="true" id="40647df3-40fc-46a9-b61d-69b99bd19077" name="Changes" comment="chore: update .idea">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/utils/buildHelper.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/utils/buildHelper.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/views/base.njk" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/views/base.njk" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -26,15 +24,15 @@
   <component name="GitRewordedCommitMessages">
     <option name="commitMessagesMapping">
       <RewordedCommitMessageMapping>
-        <option name="originalMessage" value="feat: insert JSON data into template" />
-        <option name="rewordedMessage" value="feat: inject JSON data into template" />
+        <option name="originalMessage" value="content: add table of contents" />
+        <option name="rewordedMessage" value="content: add table of contents" />
       </RewordedCommitMessageMapping>
     </option>
     <option name="currentCommit" value="1" />
-    <option name="onto" value="4d69364cf1dfdfeeb4a7618045638c1190f5c04c" />
+    <option name="onto" value="75c2dbf3873c3787bf1cadc2aed72c61e755dab0" />
   </component>
   <component name="ProblemsViewState">
-    <option name="selectedTabId" value="ProjectErrors" />
+    <option name="selectedTabId" value="CurrentFile" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1
@@ -112,63 +110,7 @@
       <workItem from="1769818573464" duration="2227000" />
       <workItem from="1769820813123" duration="874000" />
       <workItem from="1769821697002" duration="21572000" />
-      <workItem from="1769909586522" duration="6781000" />
-    </task>
-    <task id="LOCAL-00006" summary="chore: update .idea">
-      <option name="closed" value="true" />
-      <created>1769812775190</created>
-      <option name="number" value="00006" />
-      <option name="presentableId" value="LOCAL-00006" />
-      <option name="project" value="LOCAL" />
-      <updated>1769812775190</updated>
-    </task>
-    <task id="LOCAL-00007" summary="chore: update .idea">
-      <option name="closed" value="true" />
-      <created>1769812794946</created>
-      <option name="number" value="00007" />
-      <option name="presentableId" value="LOCAL-00007" />
-      <option name="project" value="LOCAL" />
-      <updated>1769812794946</updated>
-    </task>
-    <task id="LOCAL-00008" summary="build: import GOV.UK Frontend Express.js skeleton service">
-      <option name="closed" value="true" />
-      <created>1769812799735</created>
-      <option name="number" value="00008" />
-      <option name="presentableId" value="LOCAL-00008" />
-      <option name="project" value="LOCAL" />
-      <updated>1769812799735</updated>
-    </task>
-    <task id="LOCAL-00009" summary="chore: update .idea">
-      <option name="closed" value="true" />
-      <created>1769813908800</created>
-      <option name="number" value="00009" />
-      <option name="presentableId" value="LOCAL-00009" />
-      <option name="project" value="LOCAL" />
-      <updated>1769813908800</updated>
-    </task>
-    <task id="LOCAL-00010" summary="chore: bump dependencies to latest version">
-      <option name="closed" value="true" />
-      <created>1769813927148</created>
-      <option name="number" value="00010" />
-      <option name="presentableId" value="LOCAL-00010" />
-      <option name="project" value="LOCAL" />
-      <updated>1769813927148</updated>
-    </task>
-    <task id="LOCAL-00011" summary="chore: bump dependencies to latest version">
-      <option name="closed" value="true" />
-      <created>1769814119017</created>
-      <option name="number" value="00011" />
-      <option name="presentableId" value="LOCAL-00011" />
-      <option name="project" value="LOCAL" />
-      <updated>1769814119017</updated>
-    </task>
-    <task id="LOCAL-00012" summary="chore: update .idea">
-      <option name="closed" value="true" />
-      <created>1769814127403</created>
-      <option name="number" value="00012" />
-      <option name="presentableId" value="LOCAL-00012" />
-      <option name="project" value="LOCAL" />
-      <updated>1769814127403</updated>
+      <workItem from="1769909586522" duration="10304000" />
     </task>
     <task id="LOCAL-00013" summary="chore: lint">
       <option name="closed" value="true" />
@@ -506,7 +448,63 @@
       <option name="project" value="LOCAL" />
       <updated>1769913698190</updated>
     </task>
-    <option name="localTasksCounter" value="55" />
+    <task id="LOCAL-00055" summary="fix: use absolute path for CSS stylesheet so that it is available on all routes">
+      <option name="closed" value="true" />
+      <created>1769946310890</created>
+      <option name="number" value="00055" />
+      <option name="presentableId" value="LOCAL-00055" />
+      <option name="project" value="LOCAL" />
+      <updated>1769946310890</updated>
+    </task>
+    <task id="LOCAL-00056" summary="content: add table of contents">
+      <option name="closed" value="true" />
+      <created>1769947615280</created>
+      <option name="number" value="00056" />
+      <option name="presentableId" value="LOCAL-00056" />
+      <option name="project" value="LOCAL" />
+      <updated>1769947615280</updated>
+    </task>
+    <task id="LOCAL-00057" summary="content: add table of contents">
+      <option name="closed" value="true" />
+      <created>1769948415085</created>
+      <option name="number" value="00057" />
+      <option name="presentableId" value="LOCAL-00057" />
+      <option name="project" value="LOCAL" />
+      <updated>1769948415085</updated>
+    </task>
+    <task id="LOCAL-00058" summary="feat: add whitelist to image proxy">
+      <option name="closed" value="true" />
+      <created>1769949095329</created>
+      <option name="number" value="00058" />
+      <option name="presentableId" value="LOCAL-00058" />
+      <option name="project" value="LOCAL" />
+      <updated>1769949095329</updated>
+    </task>
+    <task id="LOCAL-00059" summary="feat: move recipe to /recipe/:id route">
+      <option name="closed" value="true" />
+      <created>1769949493141</created>
+      <option name="number" value="00059" />
+      <option name="presentableId" value="LOCAL-00059" />
+      <option name="project" value="LOCAL" />
+      <updated>1769949493141</updated>
+    </task>
+    <task id="LOCAL-00060" summary="chore: update .idea">
+      <option name="closed" value="true" />
+      <created>1769949685356</created>
+      <option name="number" value="00060" />
+      <option name="presentableId" value="LOCAL-00060" />
+      <option name="project" value="LOCAL" />
+      <updated>1769949685356</updated>
+    </task>
+    <task id="LOCAL-00061" summary="chore: update .idea">
+      <option name="closed" value="true" />
+      <created>1769949776714</created>
+      <option name="number" value="00061" />
+      <option name="presentableId" value="LOCAL-00061" />
+      <option name="project" value="LOCAL" />
+      <updated>1769949776714</updated>
+    </task>
+    <option name="localTasksCounter" value="62" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -527,9 +525,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="chore: @import is now deprecated as of Dart Sass 1.80.0" />
-    <MESSAGE value="chore: silence govuk-frontend deprecations&#10;&#10;See https://github.com/alphagov/govuk-frontend/issues/6664" />
-    <MESSAGE value="fix: define environment variables" />
     <MESSAGE value="fix: define service phase" />
     <MESSAGE value="build: define service phase" />
     <MESSAGE value="build: define environment variables" />
@@ -542,7 +537,6 @@
     <MESSAGE value="content: insert image and apply styling" />
     <MESSAGE value="feat: add whitelist to  image proxy" />
     <MESSAGE value="feat: add image proxy" />
-    <MESSAGE value="feat: add whitelist to image proxy" />
     <MESSAGE value="content: add recipe source" />
     <MESSAGE value="refactor: split hero image into Nunjucks partial" />
     <MESSAGE value="fix" />
@@ -551,7 +545,11 @@
     <MESSAGE value="feat: insert JSON data into template" />
     <MESSAGE value="feat: inject JSON data into template" />
     <MESSAGE value="refactor: split tags into Nunjucks partial and rename quick-reference partial" />
+    <MESSAGE value="fix: use absolute path for CSS stylesheet so that it is available on all routes" />
+    <MESSAGE value="content: add table of contents" />
+    <MESSAGE value="feat: add whitelist to image proxy" />
     <MESSAGE value="feat: move recipe to /recipe/:id route" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: move recipe to /recipe/:id route" />
+    <MESSAGE value="chore: update .idea" />
+    <option name="LAST_COMMIT_MESSAGE" value="chore: update .idea" />
   </component>
 </project>
