@@ -4,7 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="40647df3-40fc-46a9-b61d-69b99bd19077" name="Changes" comment="chore: update .idea" />
+    <list default="true" id="40647df3-40fc-46a9-b61d-69b99bd19077" name="Changes" comment="chore: update .idea">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/views/main/index.njk" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/views/main/index.njk" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/views/main/recipe.njk" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/views/main/recipe.njk" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -22,12 +26,12 @@
   <component name="GitRewordedCommitMessages">
     <option name="commitMessagesMapping">
       <RewordedCommitMessageMapping>
-        <option name="originalMessage" value="chore: update .idea" />
-        <option name="rewordedMessage" value="chore: update .idea" />
+        <option name="originalMessage" value="content: rename example" />
+        <option name="rewordedMessage" value="content: rename example" />
       </RewordedCommitMessageMapping>
     </option>
     <option name="currentCommit" value="1" />
-    <option name="onto" value="06d27ee0fe349d5588ed2483277980c6c4a08aad" />
+    <option name="onto" value="1719df872f75525f3c0eb11d0ff3ea933182a1c6" />
   </component>
   <component name="ProblemsViewState">
     <option name="selectedTabId" value="CurrentFile" />
@@ -130,14 +134,7 @@
       <workItem from="1769909586522" duration="13045000" />
       <workItem from="1769952790508" duration="28000" />
       <workItem from="1769952823222" duration="62000" />
-    </task>
-    <task id="LOCAL-00019" summary="chore: silence govuk-frontend deprecations&#10;&#10;See https://github.com/alphagov/govuk-frontend/issues/6664">
-      <option name="closed" value="true" />
-      <created>1769816528754</created>
-      <option name="number" value="00019" />
-      <option name="presentableId" value="LOCAL-00019" />
-      <option name="project" value="LOCAL" />
-      <updated>1769816528754</updated>
+      <workItem from="1769952887461" duration="2710000" />
     </task>
     <task id="LOCAL-00020" summary="fix: define service phase">
       <option name="closed" value="true" />
@@ -523,7 +520,15 @@
       <option name="project" value="LOCAL" />
       <updated>1769952843501</updated>
     </task>
-    <option name="localTasksCounter" value="68" />
+    <task id="LOCAL-00068" summary="chore: update .idea">
+      <option name="closed" value="true" />
+      <created>1769952894299</created>
+      <option name="number" value="00068" />
+      <option name="presentableId" value="LOCAL-00068" />
+      <option name="project" value="LOCAL" />
+      <updated>1769952894299</updated>
+    </task>
+    <option name="localTasksCounter" value="69" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -564,11 +569,11 @@
     <MESSAGE value="feat: inject JSON data into template" />
     <MESSAGE value="refactor: split tags into Nunjucks partial and rename quick-reference partial" />
     <MESSAGE value="fix: use absolute path for CSS stylesheet so that it is available on all routes" />
-    <MESSAGE value="content: add table of contents" />
     <MESSAGE value="feat: add whitelist to image proxy" />
     <MESSAGE value="feat: move recipe to /recipe/:id route" />
-    <MESSAGE value="feat: auto-detect table of content entries" />
     <MESSAGE value="chore: update .idea" />
-    <option name="LAST_COMMIT_MESSAGE" value="chore: update .idea" />
+    <MESSAGE value="feat: auto-detect table of content entries" />
+    <MESSAGE value="content: add table of contents" />
+    <option name="LAST_COMMIT_MESSAGE" value="content: add table of contents" />
   </component>
 </project>
