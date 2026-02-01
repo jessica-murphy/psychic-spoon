@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="40647df3-40fc-46a9-b61d-69b99bd19077" name="Changes" comment="chore: update .idea">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-    </list>
+    <list default="true" id="40647df3-40fc-46a9-b61d-69b99bd19077" name="Changes" comment="chore: update .idea" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -24,12 +22,12 @@
   <component name="GitRewordedCommitMessages">
     <option name="commitMessagesMapping">
       <RewordedCommitMessageMapping>
-        <option name="originalMessage" value="content: add table of contents" />
-        <option name="rewordedMessage" value="content: add table of contents" />
+        <option name="originalMessage" value="chore: update .idea" />
+        <option name="rewordedMessage" value="chore: update .idea" />
       </RewordedCommitMessageMapping>
     </option>
     <option name="currentCommit" value="1" />
-    <option name="onto" value="75c2dbf3873c3787bf1cadc2aed72c61e755dab0" />
+    <option name="onto" value="06d27ee0fe349d5588ed2483277980c6c4a08aad" />
   </component>
   <component name="ProblemsViewState">
     <option name="selectedTabId" value="CurrentFile" />
@@ -45,6 +43,8 @@
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Node.js.regenerateContents.js.executor&quot;: &quot;Debug&quot;,
+    &quot;Node.js.reindex.js.executor&quot;: &quot;Debug&quot;,
     &quot;Node.js.start-server.js.executor&quot;: &quot;Debug&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
@@ -54,7 +54,7 @@
     &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
     &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/Users/jessmurphy/Desktop/recipes/stack/frontend/views/main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/jessmurphy/Desktop/recipes/stack/frontend/utils&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
@@ -78,19 +78,36 @@
   </component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/frontend/utils" />
       <recent name="$PROJECT_DIR$/frontend/views/main" />
       <recent name="$PROJECT_DIR$/frontend/data" />
       <recent name="$PROJECT_DIR$/frontend/middleware" />
       <recent name="$PROJECT_DIR$/frontend/views/partials" />
-      <recent name="$PROJECT_DIR$/frontend/src/assets/images" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/frontend" />
       <recent name="$PROJECT_DIR$/frontend/data" />
       <recent name="$PROJECT_DIR$/.idea" />
       <recent name="$PROJECT_DIR$/frontend/assets" />
       <recent name="$PROJECT_DIR$/frontend/public/assets/images" />
-      <recent name="$PROJECT_DIR$/frontend/dist/assets/images" />
     </key>
+  </component>
+  <component name="RunManager" selected="Node.js.start-server.js">
+    <configuration name="reindex.js" type="NodeJSConfigurationType" temporary="true" nameIsGenerated="true" path-to-js-file="$PROJECT_DIR$/frontend/reindex.js" working-dir="$PROJECT_DIR$/frontend">
+      <EXTENSION ID="com.intellij.javascript.debugger.execution.StartBrowserRunConfigurationExtension">
+        <browser with-js-debugger="true" />
+      </EXTENSION>
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="Node.js.reindex.js" />
+      <item itemvalue="Node.js.start-server.js" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Node.js.reindex.js" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -110,55 +127,9 @@
       <workItem from="1769818573464" duration="2227000" />
       <workItem from="1769820813123" duration="874000" />
       <workItem from="1769821697002" duration="21572000" />
-      <workItem from="1769909586522" duration="10304000" />
-    </task>
-    <task id="LOCAL-00013" summary="chore: lint">
-      <option name="closed" value="true" />
-      <created>1769814681067</created>
-      <option name="number" value="00013" />
-      <option name="presentableId" value="LOCAL-00013" />
-      <option name="project" value="LOCAL" />
-      <updated>1769814681067</updated>
-    </task>
-    <task id="LOCAL-00014" summary="chore: lint">
-      <option name="closed" value="true" />
-      <created>1769814845742</created>
-      <option name="number" value="00014" />
-      <option name="presentableId" value="LOCAL-00014" />
-      <option name="project" value="LOCAL" />
-      <updated>1769814845742</updated>
-    </task>
-    <task id="LOCAL-00015" summary="chore: lint">
-      <option name="closed" value="true" />
-      <created>1769814859740</created>
-      <option name="number" value="00015" />
-      <option name="presentableId" value="LOCAL-00015" />
-      <option name="project" value="LOCAL" />
-      <updated>1769814859740</updated>
-    </task>
-    <task id="LOCAL-00016" summary="chore: lint">
-      <option name="closed" value="true" />
-      <created>1769815047532</created>
-      <option name="number" value="00016" />
-      <option name="presentableId" value="LOCAL-00016" />
-      <option name="project" value="LOCAL" />
-      <updated>1769815047532</updated>
-    </task>
-    <task id="LOCAL-00017" summary="chore: @import is now deprecated as of Dart Sass 1.80.0">
-      <option name="closed" value="true" />
-      <created>1769815296963</created>
-      <option name="number" value="00017" />
-      <option name="presentableId" value="LOCAL-00017" />
-      <option name="project" value="LOCAL" />
-      <updated>1769815296963</updated>
-    </task>
-    <task id="LOCAL-00018" summary="chore: @import is now deprecated as of Dart Sass 1.80.0">
-      <option name="closed" value="true" />
-      <created>1769815598001</created>
-      <option name="number" value="00018" />
-      <option name="presentableId" value="LOCAL-00018" />
-      <option name="project" value="LOCAL" />
-      <updated>1769815598001</updated>
+      <workItem from="1769909586522" duration="13045000" />
+      <workItem from="1769952790508" duration="28000" />
+      <workItem from="1769952823222" duration="62000" />
     </task>
     <task id="LOCAL-00019" summary="chore: silence govuk-frontend deprecations&#10;&#10;See https://github.com/alphagov/govuk-frontend/issues/6664">
       <option name="closed" value="true" />
@@ -504,7 +475,55 @@
       <option name="project" value="LOCAL" />
       <updated>1769949776714</updated>
     </task>
-    <option name="localTasksCounter" value="62" />
+    <task id="LOCAL-00062" summary="chore: update .idea">
+      <option name="closed" value="true" />
+      <created>1769950057818</created>
+      <option name="number" value="00062" />
+      <option name="presentableId" value="LOCAL-00062" />
+      <option name="project" value="LOCAL" />
+      <updated>1769950057818</updated>
+    </task>
+    <task id="LOCAL-00063" summary="chore: update .idea">
+      <option name="closed" value="true" />
+      <created>1769952642832</created>
+      <option name="number" value="00063" />
+      <option name="presentableId" value="LOCAL-00063" />
+      <option name="project" value="LOCAL" />
+      <updated>1769952642832</updated>
+    </task>
+    <task id="LOCAL-00064" summary="feat: auto-detect table of content entries">
+      <option name="closed" value="true" />
+      <created>1769952745563</created>
+      <option name="number" value="00064" />
+      <option name="presentableId" value="LOCAL-00064" />
+      <option name="project" value="LOCAL" />
+      <updated>1769952745563</updated>
+    </task>
+    <task id="LOCAL-00065" summary="chore: update .idea">
+      <option name="closed" value="true" />
+      <created>1769952762559</created>
+      <option name="number" value="00065" />
+      <option name="presentableId" value="LOCAL-00065" />
+      <option name="project" value="LOCAL" />
+      <updated>1769952762559</updated>
+    </task>
+    <task id="LOCAL-00066" summary="chore: update .idea">
+      <option name="closed" value="true" />
+      <created>1769952816034</created>
+      <option name="number" value="00066" />
+      <option name="presentableId" value="LOCAL-00066" />
+      <option name="project" value="LOCAL" />
+      <updated>1769952816034</updated>
+    </task>
+    <task id="LOCAL-00067" summary="chore: update .idea">
+      <option name="closed" value="true" />
+      <created>1769952843501</created>
+      <option name="number" value="00067" />
+      <option name="presentableId" value="LOCAL-00067" />
+      <option name="project" value="LOCAL" />
+      <updated>1769952843501</updated>
+    </task>
+    <option name="localTasksCounter" value="68" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -525,7 +544,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="fix: define service phase" />
     <MESSAGE value="build: define service phase" />
     <MESSAGE value="build: define environment variables" />
     <MESSAGE value="chore: add TODO not to header" />
@@ -549,6 +567,7 @@
     <MESSAGE value="content: add table of contents" />
     <MESSAGE value="feat: add whitelist to image proxy" />
     <MESSAGE value="feat: move recipe to /recipe/:id route" />
+    <MESSAGE value="feat: auto-detect table of content entries" />
     <MESSAGE value="chore: update .idea" />
     <option name="LAST_COMMIT_MESSAGE" value="chore: update .idea" />
   </component>
