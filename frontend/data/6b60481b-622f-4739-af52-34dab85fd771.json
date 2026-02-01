@@ -1,0 +1,19 @@
+{
+  "id": "6b60481b-622f-4739-af52-34dab85fd771",
+  "title": "Empty template",
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Example_image.png",
+    "alt": "Grey background with text reading example image."
+  },
+  "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+  "ingredients": [],
+  "prepTime": 0,
+  "cookTime": 0,
+  "yield": 0,
+  "tags": [],
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:Example_image.png",
+    "text": "Wikimedia Commons"
+  },
+  "method": []
+}
