@@ -100,8 +100,8 @@
       <method v="2" />
     </configuration>
     <list>
-      <item itemvalue="Node.js.reindex.js" />
       <item itemvalue="Node.js.start-server.js" />
+      <item itemvalue="Node.js.reindex.js" />
     </list>
     <recent_temporary>
       <list>

@@ -4,3 +4,6 @@
 # Node
 node_modules/
 public/
+
+# Do not commit table of contents: re-indexed on each build
+**/contents.json
