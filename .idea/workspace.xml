@@ -4,10 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="40647df3-40fc-46a9-b61d-69b99bd19077" name="Changes" comment="chore: update .idea">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/views/main/index.njk" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/views/main/index.njk" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/views/main/recipe.njk" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/views/main/recipe.njk" afterDir="false" />
+    <list default="true" id="40647df3-40fc-46a9-b61d-69b99bd19077" name="Changes" comment="content: content changes">
+      <change beforePath="$PROJECT_DIR$/frontend/views/partials/ingredients.njk" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/views/partials/ingredients.njk" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -134,15 +132,7 @@
       <workItem from="1769909586522" duration="13045000" />
       <workItem from="1769952790508" duration="28000" />
       <workItem from="1769952823222" duration="62000" />
-      <workItem from="1769952887461" duration="2710000" />
-    </task>
-    <task id="LOCAL-00020" summary="fix: define service phase">
-      <option name="closed" value="true" />
-      <created>1769817078109</created>
-      <option name="number" value="00020" />
-      <option name="presentableId" value="LOCAL-00020" />
-      <option name="project" value="LOCAL" />
-      <updated>1769817078109</updated>
+      <workItem from="1769952887461" duration="3031000" />
     </task>
     <task id="LOCAL-00021" summary="build: define service phase">
       <option name="closed" value="true" />
@@ -528,7 +518,15 @@
       <option name="project" value="LOCAL" />
       <updated>1769952894299</updated>
     </task>
-    <option name="localTasksCounter" value="69" />
+    <task id="LOCAL-00069" summary="content: content changes">
+      <option name="closed" value="true" />
+      <created>1769955782906</created>
+      <option name="number" value="00069" />
+      <option name="presentableId" value="LOCAL-00069" />
+      <option name="project" value="LOCAL" />
+      <updated>1769955782906</updated>
+    </task>
+    <option name="localTasksCounter" value="70" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -549,7 +547,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="build: define service phase" />
     <MESSAGE value="build: define environment variables" />
     <MESSAGE value="chore: add TODO not to header" />
     <MESSAGE value="build: define environment variables" />
@@ -574,6 +571,7 @@
     <MESSAGE value="chore: update .idea" />
     <MESSAGE value="feat: auto-detect table of content entries" />
     <MESSAGE value="content: add table of contents" />
-    <option name="LAST_COMMIT_MESSAGE" value="content: add table of contents" />
+    <MESSAGE value="content: content changes" />
+    <option name="LAST_COMMIT_MESSAGE" value="content: content changes" />
   </component>
 </project>
