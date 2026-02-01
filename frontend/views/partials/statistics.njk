@@ -1,16 +1,16 @@
 <h3 class="govuk-heading-m">Prepare</h3>
-    <p class="govuk-body">Less than 30 minutes</p>
+    <p class="govuk-body">{{ prepTime }}</p>
 
 <h3 class="govuk-heading-m">Cook</h3>
-    <p class="govuk-body">10 to 30 mins</p>
+    <p class="govuk-body">{{ cookTime }}</p>
 
 <h3 class="govuk-heading-m">Serve</h3>
-    <p class="govuk-body">Serves 4</p>
+    <p class="govuk-body">Serves {{ yield }}</p>
 
 <h3 class="govuk-heading-m">Dietary</h3>
     <p class="govuk-body">Healthy | Nut-free | Pregnancy-friendly</p>
 
 <h3 class="govuk-heading-m">Source</h3>
     <p class="govuk-body">
-        <a href="https://www.bbc.co.uk/food/recipes/garlic_rosemary_chicken_51154" class="govuk-link">BBC Food</a>
+        <a href="{{ source.url }}" class="govuk-link">{{ source.text }}</a>
     </p>

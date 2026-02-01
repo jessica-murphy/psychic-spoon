@@ -1,27 +1,8 @@
 <h2 class="govuk-heading-l">Method</h2>
     <ol class="govuk-list govuk-list--number govuk-list--spaced">
-        <li>
-            Chop the garlic on a chopping board. Sprinkle with sea salt and use the side of the knife to crush the garlic until a rough paste forms. Add the rosemary and lemon zest and finely chop everything together.
-        </li>
-        <li>
-            Put the chicken fillets into a large bowl along with a tablespoon of the olive oil and the garlic and rosemary paste. Stir to fully coat the chicken. (If you have time you can leave the chicken to marinate in the fridge for up to 24 hours.)    </li>
-        </li>
-        <li>
-            Heat a large non-stick frying pan with a tight-fitting lid over a high heat. Add the remaining tablespoon of olive oil. Once hot, fry the chicken breasts for 2 minutes on each side until golden-brown. Transfer to a plate and set aside.    </li>
-        </li>
-        <li>
-            Add the butter, cherry tomatoes, courgette, pepper and balsamic vinegar to the pan. Cook, stirring often, until the tomatoes start to soften.     </li>
-        </li>
-        <li>
-            Reduce the heat and return the chicken to the pan, nestling it into the vegetables. Cover with a lid and cook for 10 minutes, or until the chicken is cooked through and the tomatoes have cooked down slightly.     </li>
-        </li>
-        <li>
-            Remove the lid and cook for a further 5 minutes. Use a fork to burst some of the tomatoes to release some of their juices for the sauce.    </li>
-        </li>
-        <li>
-            While the chicken cooks, bring a large saucepan of salted water to the boil and add the gnocchi. Cook for 1–2 minutes until they float to the surface, then remove with a slotted spoon and add straight to the chicken pan, along with the basil leaves.    </li>
-        </li>
-        <li>
-            Serve the chicken and gnocchi in wide bowls garnished with extra basil leaves, pecorino and a seasoning of salt and pepper.
-        </li>
+        {% for step in method %}
+            <li>{{ step }}</li>
+        {% else %}
+            Looks like the chef kept this one secret.
+        {% endfor %}
     </ol>
